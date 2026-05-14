@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>atividade-formulario</title>
+  </head>
+  <body>
+    <header>
+        <h1>Cadastro de Usuario</h1>
+    </header>
+
+    <section class="formulario">
+
+      <form>
+
+        <label for="nome">Nome Completo:</label>
+        <input class="info" type="text" id="nome" placeholder="Ex: João">
+      
+        <div class="linha">
+
+          <div class="campo-maior">
+            <label for="cidade">Cidade:</label>
+            <input class="info" type="text" id="cidade" placeholder="Ex: São Paulo" >
+          </div>
+
+          <div class="campo-menor">
+            <label for="estado">Estado:</label>
+            <select class="info" id="estado">
+              <option value="">AC</option>
+              <option value="">AL</option>
+              <option value="">AP</option>
+              <option value="">AM</option>
+              <option value="">BA</option>
+              <option value="">CE</option>
+              <option value="">DF</option>
+              <option value="">ES</option>
+              <option value="">GO</option>
+              <option value="">MA</option>
+              <option value="">MT</option>
+              <option value="">MS</option>
+              <option value="">MG</option>
+              <option value="">PA</option>
+              <option value="">PB</option>
+              <option value="">PR</option>
+              <option value="">PE</option>
+              <option value="">PI</option>
+              <option value="">RJ</option>
+              <option value="">RN</option>
+              <option value="">RS</option>
+              <option value="">RO</option>
+              <option value="">RR</option>
+              <option value="">SC</option>
+              <option value="">SP</option>
+              <option value="">SE</option>
+              <option value="">TO</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="linha">
+
+          <div class="campo-maior">
+            <label for="rua">Rua:</label>
+            <input class="info" type="text" id="rua" placeholder="Ex: R. João Lima da Costa">
+          </div>
+
+          <div class="campo-menor">
+            <label for="numero">N° da Casa:</label>
+            <input class="info" type="text" id="numero" placeholder="Ex: 55">
+          </div>
+
+        </div>
+      
+        <label for="ponto">Ponto de Referencia:</label>
+        <input class="info" type="text" id="ponto" placeholder="Ex: Perto do Xamegão">      
+
+      
+        <label for="data-nascimento">Data de Nascimento:</label>
+        <input class="info" type="date" id="data-nascimento">
+      
+      
+          <label for="genero">Genero:</label>
+          <select class="info" id="genero">
+            <option value="">Masculino</option>
+            <option value="">Feminino</option>
+            <option value="">Outro</option>
+          </select>
+
+      
+          <label for="estado-civil">Estado Civil:</label>
+          <select class="info" id="estado-civil">
+            <option value="">Solterio</option>
+            <option value="">Casado</option>
+            <option value="">Divorciado(a)</option>
+          </select>
+      
+      
+        <label for="email">Email:</label>
+        <input class="info" type="email" id="email" placeholder="Ex: joao@gmail.com">
+      
+      
+        <label for="senha">Senha:</label>
+        <input class="info" type="password" id="senha">
+        
+        <button class="info">
+          ENVIAR
+        </button>
+
+      </form>
+
+    </section>  
+  </body>
+</html>
